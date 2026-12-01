@@ -51,6 +51,7 @@ INSTALLED_APPS = [
     "rest_framework",
     # Applications du projet
     "core",
+    "tracker"
 ]
 
 MIDDLEWARE = [
