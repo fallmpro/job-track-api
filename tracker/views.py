@@ -5,6 +5,7 @@ from .serializers import (
     CompanySerializer,
     FollowUpSerializer,
     JobApplicationSerializer,
+
 )
 
 
